@@ -1,0 +1,3 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`ResultCardComponent > renders result details and lines 1`] = `"<div class="card bg-danger-subtle border border-danger-subtle" data-index="0"><div class="card-header d-flex justify-content-between align-items-center"><span>Offline • Vowels • Jan 1, 2023, 1:00:00 AM</span><span class="badge bg-secondary">#1</span></div><div class="card-body"><pre class="mb-3 small bg-light p-2 border rounded" style="white-space: pre-wrap;">Example</pre><ul class="mb-0"><li> The letter A appears 2 times in your text. </li><li> The letter E appears 2 times in your text. </li><!--container--></ul></div></div>"`;

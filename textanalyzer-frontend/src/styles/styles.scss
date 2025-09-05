@@ -1,0 +1,16 @@
+// Project variables via @use (no deprecation)
+@use './variables' as vars;
+
+// App overrides (Bootstrap CSS is imported in main.ts before this file)
+body {
+  background-color: vars.$body-bg;
+}
+
+// Analyzer page specific
+app-analyzer {
+  // place page-specific styles here as needed
+}
+// Analyzer page specific (moved from component styles)
+app-analyzer {
+  // place page-specific styles here as needed
+}

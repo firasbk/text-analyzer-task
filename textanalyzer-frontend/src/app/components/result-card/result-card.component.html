@@ -1,0 +1,27 @@
+<div
+  class="card"
+  [attr.data-index]="index"
+  [ngClass]="
+    result.mode === 'offline'
+      ? 'bg-danger-subtle border border-danger-subtle'
+      : 'bg-success-subtle border border-success-subtle'
+  "
+>
+  <div class="card-header d-flex justify-content-between align-items-center">
+    <span
+      >{{ result.mode | titlecase }} • {{ result.kind | titlecase }} •
+      {{ result.timestamp | date: 'medium' }}</span
+    >
+    <span class="badge bg-secondary">#{{ index + 1 }}</span>
+  </div>
+  <div class="card-body">
+    <pre class="mb-3 small bg-light p-2 border rounded" style="white-space: pre-wrap">{{
+      result.input
+    }}</pre>
+    <ul class="mb-0">
+      <li *ngFor="let entry of keyValue(result.payload.counts)">
+        {{ renderLine(entry.key, entry.value) }}
+      </li>
+    </ul>
+  </div>
+</div>
